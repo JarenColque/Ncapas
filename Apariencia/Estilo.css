@@ -1,0 +1,172 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #121212;
+    color: #e5e5e5;
+    margin: 0;
+    padding: 20px;
+}
+
+div {
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.6);
+}
+
+h1 {
+    text-align: center;
+    color: #00e5ff;
+    margin-bottom: 20px;
+}
+
+a {
+    color: #00e5ff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #00bcd4;
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+thead {
+    background: #272727;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+tr {
+    background: #1c1c1c;
+    border-bottom: 1px solid #333;
+}
+
+tr:hover {
+    background: #292929;
+}
+
+table a {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+table a:hover {
+    opacity: 0.8;
+}
+
+a[href*="modificar"] {
+    background: #0066ff;
+    color: white !important;
+}
+
+a[href*="borrar"] {
+    background: #ff1744;
+    color: white !important;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input[type="text"], input[type="number"], textarea {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    background: #2b2b2b;
+    color: white;
+}
+
+input[type="submit"] {
+    background: #00e5ff;
+    color: #000;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+input[type="submit"]:hover {
+    background: #00bcd4;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 20px;
+    background: #424242;
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: #eee !important;
+}
+
+.volver:hover {
+    background: #5a5a5a;
+}
+.boton {
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.boton:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+.boton:active {
+    transform: scale(0.97);
+}
+select {
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    background: #2b2b2b;
+    color: #fff;
+    cursor: pointer;
+    outline: none;
+    transition: 0.2s;
+    appearance: none;
+}
+
+select:hover {
+    background: #333;
+}
+
+select:focus {
+    box-shadow: 0 0 5px #00e5ff;
+}
+
+option {
+    background: #1e1e1e;
+    color: #fff;
+    padding: 10px;
+    font-size: 16px;
+}
+
+option:hover {
+    background: #00e5ff;
+    color: #000;
+}
